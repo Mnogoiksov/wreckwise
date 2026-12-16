@@ -48,6 +48,20 @@ Captured from the original Next.js UI running locally with synthetic API respons
 
 ![Work calendar](screenshots/07-work-calendar.png)
 
+### Operational analytics dashboard (offline demo)
+
+![Operational analytics dashboard (offline demo)](screenshots/08-live-analytics.png)
+
+### Department task workflow
+
+![Department task workflow](screenshots/09-department-workflow.png)
+
+### Employee task assignments
+
+![Employee task assignments](screenshots/10-employee-workflow.png)
+
+The analytics values and employee activity are synthetic examples. Live WebSocket updates were disconnected during this capture.
+
 ## System overview
 
 ```mermaid
