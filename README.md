@@ -16,6 +16,38 @@ WreckWise was built around a practical problem: a collision repair shop needs to
 - Operational dashboards, workload and time-based reporting.
 - AI-generated management summaries and recommendations grounded in shop metrics, with caching and fallback behavior.
 
+## Application screenshots
+
+Captured from the original Next.js UI running locally with synthetic API responses and an offline font fallback. Employee names, repair orders, vehicle identifiers, schedules, work times and AI recommendations are example fixtures, not actual customer or operational data. The original database and real AI services were not used; write operations were blocked.
+
+### Manager dashboard
+
+![Manager dashboard](screenshots/01-manager-dashboard.png)
+
+### Active jobs
+
+![Active jobs](screenshots/02-active-jobs.png)
+
+### Repair orders
+
+![Repair orders](screenshots/03-repair-orders.png)
+
+### AI recommendations
+
+![AI recommendations](screenshots/04-ai-recommendations.png)
+
+### New repair order — filled demonstration form
+
+![New repair order](screenshots/05-new-repair-order.png)
+
+### Department board
+
+![Department board](screenshots/06-department-board.png)
+
+### Work calendar
+
+![Work calendar](screenshots/07-work-calendar.png)
+
 ## System overview
 
 ```mermaid
