@@ -62,6 +62,16 @@ Captured from the original Next.js UI running locally with synthetic API respons
 
 The analytics values and employee activity are synthetic examples. Live WebSocket updates were disconnected during this capture.
 
+### Repair order details
+
+![Repair order details](screenshots/11-repair-details.png)
+
+### Employee time manager
+
+![Employee time manager](screenshots/12-time-manager.png)
+
+Synthetic repair record and clock-in controls; no time entries were created.
+
 ## System overview
 
 ```mermaid
